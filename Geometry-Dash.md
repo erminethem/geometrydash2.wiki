@@ -1,0 +1,1 @@
+Are you longing for the rhythm-based platformer action of [Geometry Dash](https://geometrydashgame.co)? In this genre, are you looking for new experiences and challenges? Think about Geometry Lite, a fan-made game that isn't officially affiliated with the developer but takes cues from the popular Geometry Dash.
